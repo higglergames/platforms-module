@@ -1,2 +1,1 @@
-# platforms-module
-Platforms Module
+# Platforms Module
