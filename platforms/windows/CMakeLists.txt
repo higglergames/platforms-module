@@ -1,0 +1,5 @@
+target_compile_definitions(${PROJECT_NAME} PUBLIC UNICODE _UNICODE WIN32_LEAN_AND_MEAN NOMINMAX)
+ target_precompile_headers(${PROJECT_NAME} PUBLIC headers.hpp)
+    target_compile_options(${PROJECT_NAME} PUBLIC /W4 /permissive- /utf-8)
+     target_link_libraries(${PROJECT_NAME} PUBLIC user32 gdi32 ole32 shell32)
+            target_sources(${PROJECT_NAME} PUBLIC window.cpp)
