@@ -1,11 +1,13 @@
 #pragma once
 
+#include "core/window_settings.hpp"
+
 namespace core::base
 {
     class Window
     {
     public:
-        virtual void  create() = 0;
+        virtual void  create(const window_settings& settings) = 0;
         virtual void destroy() = 0;
 
         virtual void show() const noexcept = 0;
