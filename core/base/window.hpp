@@ -7,6 +7,12 @@ namespace core::base
     class Window
     {
     public:
+        Window() = default;
+        virtual ~Window() = default;
+
+        Window(const Window&) = delete;
+        Window& operator=(const Window&) = delete;
+
         virtual void  create(const window_settings& settings) = 0;
         virtual void destroy() = 0;
 
@@ -16,12 +22,5 @@ namespace core::base
         virtual void set_fullscreen(bool fullscreen) = 0;
 
         [[nodiscard]] virtual bool fullscreen() const = 0;
-
-        Window(const Window&) = delete;
-        Window& operator=(const Window&) = delete;
-
-    protected:
-         Window() = default;
-        ~Window() = default;
     };
 }
